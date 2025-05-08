@@ -79,7 +79,7 @@ const EcopolisConfiabilidad = () => {
       borderRadius: '0.5rem',
       padding: '1.5rem',
       marginBottom: '1.5rem',
-      color: 'white'
+      color: 'blue'
     },
     item: {
       display: 'flex',
