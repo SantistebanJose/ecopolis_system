@@ -97,6 +97,10 @@ const PortadaEcopolis = () => {
             <span style={styles.dot}>•</span>
             <span>Juan Cajan Polo</span>
           </div>
+          <div style={styles.integrante}>
+            <span style={styles.dot}>•</span>
+            <span>Aldair Diaz Cruz</span>
+          </div>
         </div>
       </div>
       
