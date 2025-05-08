@@ -9,6 +9,7 @@ import ComponentesIntegridad from './components/ComponentesIntegridad';
 import SistemaIntegridad from './components/SistemaIntegridad';
 import EcopolisCuidado from './components/cuidado';
 import EcopolisConfiabilidad from './components/confiabilidad';
+import EcopolisCumplimiento from './components/cumplimiento';
 
 function App() {
   return (
@@ -33,6 +34,9 @@ function App() {
         </div>
         <div style={{width: '100%', maxWidth: '900px', margin: '20px auto'}}>
           <EcopolisConfiabilidad />
+        </div>
+        <div style={{width: '100%', maxWidth: '900px', margin: '20px auto'}}>
+          <EcopolisCumplimiento />
         </div>
       </header>
     </div>
