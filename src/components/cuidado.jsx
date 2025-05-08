@@ -16,7 +16,7 @@ const EcopolisCuidado = () => {
       flexDirection: 'column',
     },
     header: {
-      backgroundColor: '#f87171',
+      backgroundColor: '#2563eb',
       borderRadius: '0.5rem',
       padding: '1.5rem',
       marginBottom: '1.5rem',
