@@ -75,7 +75,7 @@ const EcopolisConfiabilidad = () => {
       marginRight: '0.75rem'
     },
     box: {
-      backgroundColor: '#2563eb',
+      backgroundColor: '##a6d7f9',
       borderRadius: '0.5rem',
       padding: '1.5rem',
       marginBottom: '1.5rem',
