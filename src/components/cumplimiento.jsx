@@ -17,7 +17,7 @@ const EcopolisCumplimiento = () => {
       flexDirection: 'column'
     },
     header: {
-      backgroundColor: '#10b981',
+      backgroundColor: '#2563eb',
       borderRadius: '0.5rem',
       padding: '1.5rem',
       marginBottom: '1.5rem',
