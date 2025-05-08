@@ -1,11 +1,11 @@
 // src/App.js
 import React from 'react';
 import './App.css';
-import IntegrityFlow from './components/IntegrityFlow';
 import PortadaEcopolis from './components/portada';
+
+import IntegrityFlow from './components/IntegrityFlow';
 import ComponentesIntegridad from './components/ComponentesIntegridad';
 import SistemaIntegridad from './components/SistemaIntegridad';
-import PortadaEcopolis from './components/portada';
 
 function App() {
   return (
