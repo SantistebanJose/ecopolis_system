@@ -4,8 +4,10 @@ import './App.css';
 import PortadaEcopolis from './components/portada';
 
 import IntegrityFlow from './components/IntegrityFlow';
+
 import ComponentesIntegridad from './components/ComponentesIntegridad';
 import SistemaIntegridad from './components/SistemaIntegridad';
+import EcopolisCuidado from './components/cuidado';
 
 function App() {
   return (
@@ -23,6 +25,9 @@ function App() {
         </div>
         <div style={{width: '100%', maxWidth: '900px', margin: '20px auto'}}>
           <SistemaIntegridad />
+        </div>
+        <div style={{width: '100%', maxWidth: '900px', margin: '20px auto'}}>
+          <EcopolisCuidado />
         </div>
       </header>
     </div>
