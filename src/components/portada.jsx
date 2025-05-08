@@ -4,7 +4,7 @@ const PortadaEcopolis = () => {
   // Estilos
   const styles = {
     container: {
-      backgroundColor: '#f87171', 
+      backgroundColor: 'white', 
       borderRadius: '0.5rem',
       boxShadow: '0 4px 6px rgba(0, 0, 0, 0.1)',
       padding: '3rem 2rem',
@@ -13,7 +13,7 @@ const PortadaEcopolis = () => {
       flexDirection: 'column',
       justifyContent: 'center',
       alignItems: 'center',
-      color: 'white',
+      color: 'blue',
       textAlign: 'center',
     },
     title: {
