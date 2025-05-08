@@ -56,7 +56,7 @@ const EcopolisCumplimiento = () => {
       padding: '1rem'
     },
     box: {
-      backgroundColor: '#2563eb',
+      backgroundColor: '#0d9488',
       borderRadius: '0.5rem',
       padding: '1.5rem',
       marginBottom: '1.5rem',
@@ -69,7 +69,7 @@ const EcopolisCumplimiento = () => {
       marginBottom: '1.5rem'
     },
     card: {
-      backgroundColor: '#2563eb',
+      backgroundColor: '#ecfdf5',
       borderRadius: '0.5rem',
       padding: '1.5rem',
       border: '1px solid #d1fae5',
@@ -120,7 +120,7 @@ const EcopolisCumplimiento = () => {
       color: '#047857'
     },
     planItem: {
-      backgroundColor: '#2563eb',
+      backgroundColor: '#0d9488',
       borderRadius: '0.5rem',
       padding: '1rem',
       marginBottom: '1rem',
@@ -266,8 +266,7 @@ const EcopolisCumplimiento = () => {
           </div>
         </div>
         <br />
-        <br />
-        <br />
+        
         <div style={styles.box}>
           <h3 style={{fontSize: '1.3rem', fontWeight: 'bold', marginBottom: '1rem', textAlign: 'center'}}>
             Implementación de Normativas en Ecópolis
