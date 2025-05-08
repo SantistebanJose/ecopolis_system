@@ -266,6 +266,8 @@ const EcopolisCumplimiento = () => {
           </div>
         </div>
         <br />
+                <br />
+                <br />
         
         <div style={styles.box}>
           <h3 style={{fontSize: '1.3rem', fontWeight: 'bold', marginBottom: '1rem', textAlign: 'center'}}>
